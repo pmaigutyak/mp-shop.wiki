@@ -22,3 +22,7 @@ logo = models.ImageField(
         _("Logo"), upload_to='product_category_logos', max_length=255,
         blank=True, null=True)
 ```
+### Category description
+```
+description = models.TextField(_('Description'), blank=True)
+```
